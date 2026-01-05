@@ -1,0 +1,39 @@
+﻿@{
+    var actionName = this.ViewContext.RouteData.Values["action"].ToString();
+}
+<header class="header_01 isSticky">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-2 cusLogo">
+                <div class="logo">
+                    <a class="@(actionName == "Index" ? "active" : "")" asp-controller="Home" asp-action="Index">
+                        <img src="~/images/logo.png" alt="Makeover" />
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-8 menu-col">
+                <a href="javascript:void(0)" class="menu_btn"><i class="icofont-navigation-menu"></i></a>
+                <nav class="mainMenu">
+                    <ul>
+                        <li>
+                            <a class="@(actionName == "Index" ? "active" : "")" asp-controller="Home" asp-action="Index">Home</a>
+                        </li>
+                        <li>
+                            <a class="@(actionName == "About" ? "active" : "")" asp-controller="Home" asp-action="About">About</a>
+                        </li>
+                        <li>
+                            <a class="@(actionName == "Service" ? "active" : "")" asp-controller="Home" asp-action="Service">Services</a>
+                        </li>
+                        <li>
+                            <a class="@(actionName == "Blog" ? "active" : "")" asp-controller="Home" asp-action="Blog">Blog</a>
+                        </li>
+                        <li>
+                            <a class="@(actionName == "Appointment" ? "active" : "")" asp-controller="Home" asp-action="Appointment">Appointment</a>
+                        </li>
+                        <li><a class="@(actionName == "Contact" ? "active" : "")" asp-controller="Home" asp-action="Contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </div>
+</header>

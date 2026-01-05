@@ -1,0 +1,95 @@
+﻿
+@{
+    ViewData["Title"] = "Appointment";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<!-- Begin:: Banner Section -->
+<section class="page_banner">
+    <div class="layer_img move_anim animated">
+        <img src="~/images/bg/page_layer.png" alt="" />
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-5 offset-lg-1">
+                <h2 class="banner-title">Appointment</h2>
+                <p class="breadcrumbs"><a href="index.html">Home</a><span>/</span>appointment</p>
+            </div>
+            <div class="col-lg-6 animated pnl">
+                <div class="page_layer">
+                    <img src="~/images/bg/banner_layer.png" alt="" />
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- End:: Banner Section -->
+<!-- Begin:: Appointment Section -->
+<section class="commonSection apointmentSection">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="appointment_area">
+                    <div class="row">
+                        <div class="col-lg-7 col-md-7">
+                            <div class="appointment_form">
+                                <h3>Make Appointment</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
+                                <form action="#" method="post" class="row">
+                                    <div class="input-field col-lg-6">
+                                        <input type="text" name="name" placeholder="Name" />
+                                    </div>
+                                    <div class="input-field col-lg-6">
+                                        <input type="email" name="email" placeholder="E-mail" />
+                                    </div>
+                                    <div class="input-field col-lg-6">
+                                        <input type="number" name="phone" placeholder="Phone Number" />
+                                    </div>
+                                    <div class="input-field col-lg-6">
+                                        <select name="select_subject">
+                                            <option selected="selected">Select Subject</option>
+                                            <option>Sports Massage</option>
+                                            <option>Stone Massage</option>
+                                            <option>Body Massage</option>
+                                            <option>Head Massage</option>
+                                            <option>Facial & Massage</option>
+                                        </select>
+                                    </div>
+                                    <div class="input-field col-lg-12">
+                                        <input type="text" name="date_time" class="datetime-picker" placeholder="Select Date & Time" />
+                                        <i class="icofont-ui-calendar"></i>
+                                    </div>
+                                    <div class="input-field col-lg-12">
+                                        <textarea name="message" placeholder="Your Message"></textarea>
+                                    </div>
+                                    <div class="input-field col-lg-12">
+                                        <button type="submit" class="mo_btn"><i class="icofont-calendar"></i>Make  An Appointment</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 col-md-5">
+                            <div class="icon_box_01">
+                                <h4><i class="icofont-clock-time"></i>Hours:</h4>
+                                <p>
+                                    Mon to Fri: 7:30 am — 1:00 am<br>
+                                    Sat: 9:00 am — 1:00 am<br>
+                                    Sun: 9:00 am — 11:30 pm
+                                </p>
+                            </div>
+                            <div class="icon_box_01">
+                                <h4><i class="icofont-location-pin"></i>Location:</h4>
+                                <p>
+                                    85 Royal Mint Street,<br>
+                                    London, E1 8LG<br>
+                                    United Kingdom
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- End:: Appointment Section -->

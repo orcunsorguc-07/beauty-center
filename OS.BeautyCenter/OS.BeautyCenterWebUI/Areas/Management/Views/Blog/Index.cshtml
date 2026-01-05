@@ -1,0 +1,79 @@
+﻿@model ICollection<OS.BeautyCenterWebUI.Models.Entities.Blog>
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Areas/Management/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="row">
+    <div class="col-lg-12 mb-4 order-0">
+        <div class="card">
+            <div class="card-header">
+                <a class="btn btn-primary rounded-pill float-end" asp-controller="Blog" asp-action="Create">Yeni</a>
+            </div>
+            <div class="table-responsive text-nowrap">
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>Zaman</th>
+                            <th>Açıklama</th>
+                            <th>Resim</th>
+                        </tr>
+                    </thead>
+                    <tbody class="table-border-bottom-0">
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td>
+                                    @item.Date
+                                </td>
+                                <td>
+                                    @item.Descreption
+                                </td>
+                                <td>
+                                    <img src="~/@(item.Image)" width="75" />
+                                </td>
+
+                                <td>
+                                    <a class="btn btn-primary rounded-pill" asp-controller="Blog" asp-action="Edit" asp-route-id="@item.Id">Düzenle</a>&ensp;
+
+                                    <a class="btn btn-danger rounded-pill btn-delete" id="@item.Id" href="#">Sil</a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            $(document).on('click', '.btn-delete', async function () {
+                var elem = this;
+                var action = await ConfirmModal("Silmek istediğinizden emin misiniz?");
+                if (action) {
+                    $.ajax({
+                        url: '/Management/Blog/Delete',
+                        type: 'POST',
+                        dataType: 'json',
+                        data: { "id": elem.id },
+                        success: function (e) {
+                            $(elem).closest('tr').remove();
+                            ShowSuccess("Silindi!");
+                        },
+                        error: function (e) {
+                            ShowError("Silinemedi!");
+                        }
+                    });
+                }
+                else {
+                    ShowInfo("İptal Edildi!");
+                }
+
+            });
+        });
+    </script>
+}
+

@@ -1,0 +1,499 @@
+wwwroot\css\animate.css
+wwwroot\css\bootstrap.css
+wwwroot\css\icofont.css
+wwwroot\css\ignore_for_wp.css
+wwwroot\css\jquery.datetimepicker.min.css
+wwwroot\css\lightcase.css
+wwwroot\css\lightslider.css
+wwwroot\css\makeover-icon.css
+wwwroot\css\nice-select.css
+wwwroot\css\nounicon.css
+wwwroot\css\owl.carousel.min.css
+wwwroot\css\owl.theme.default.min.css
+wwwroot\css\preset.css
+wwwroot\css\responsive.css
+wwwroot\css\settings.css
+wwwroot\css\slick.css
+wwwroot\css\theme.css
+wwwroot\fonts\icofont.woff
+wwwroot\fonts\icofont.woff2
+wwwroot\fonts\lightcase.eot
+wwwroot\fonts\lightcase.svg
+wwwroot\fonts\lightcase.ttf
+wwwroot\fonts\lightcase.woff
+wwwroot\fonts\MakeOver.eot
+wwwroot\fonts\MakeOver.svg
+wwwroot\fonts\MakeOver.ttf
+wwwroot\fonts\MakeOver.woff
+wwwroot\fonts\noun.eot
+wwwroot\fonts\noun.svg
+wwwroot\fonts\noun.ttf
+wwwroot\fonts\noun.woff
+wwwroot\fonts\revicons\revicons.eot
+wwwroot\fonts\revicons\revicons.svg
+wwwroot\fonts\revicons\revicons.ttf
+wwwroot\fonts\revicons\revicons.woff
+wwwroot\images\about\1.png
+wwwroot\images\about\2.png
+wwwroot\images\about\3.png
+wwwroot\images\about\4.png
+wwwroot\images\bg\10.jpg
+wwwroot\images\bg\10.png
+wwwroot\images\bg\11.jpg
+wwwroot\images\bg\11.png
+wwwroot\images\bg\12.jpg
+wwwroot\images\bg\12.png
+wwwroot\images\bg\13.png
+wwwroot\images\bg\14.png
+wwwroot\images\bg\15.png
+wwwroot\images\bg\16.png
+wwwroot\images\bg\17.png
+wwwroot\images\bg\18.png
+wwwroot\images\bg\19.png
+wwwroot\images\bg\2.jpg
+wwwroot\images\bg\20.png
+wwwroot\images\bg\21.png
+wwwroot\images\bg\22.png
+wwwroot\images\bg\23.png
+wwwroot\images\bg\24.png
+wwwroot\images\bg\25.png
+wwwroot\images\bg\26.png
+wwwroot\images\bg\27.png
+wwwroot\images\bg\3.jpg
+wwwroot\images\bg\4.jpg
+wwwroot\images\bg\4.png
+wwwroot\images\bg\5.jpg
+wwwroot\images\bg\5.png
+wwwroot\images\bg\6.jpg
+wwwroot\images\bg\6.png
+wwwroot\images\bg\7.jpg
+wwwroot\images\bg\7.png
+wwwroot\images\bg\8.jpg
+wwwroot\images\bg\8.png
+wwwroot\images\bg\9.jpg
+wwwroot\images\bg\9.png
+wwwroot\images\bg\banner_after.png
+wwwroot\images\bg\banner_layer.png
+wwwroot\images\bg\footer.png
+wwwroot\images\bg\layer.png
+wwwroot\images\bg\page_layer.png
+wwwroot\images\bg\sl2.png
+wwwroot\images\blog\1.jpg
+wwwroot\images\blog\10.jpg
+wwwroot\images\blog\11.jpg
+wwwroot\images\blog\12.jpg
+wwwroot\images\blog\13.jpg
+wwwroot\images\blog\14.jpg
+wwwroot\images\blog\2.jpg
+wwwroot\images\blog\3.jpg
+wwwroot\images\blog\4.jpg
+wwwroot\images\blog\5.jpg
+wwwroot\images\blog\6.jpg
+wwwroot\images\blog\7.jpg
+wwwroot\images\blog\8.jpg
+wwwroot\images\blog\9.jpg
+wwwroot\images\blog\a1.jpg
+wwwroot\images\blog\a2.jpg
+wwwroot\images\blog\a3.jpg
+wwwroot\images\blog\author.jpg
+wwwroot\images\blog\t1.jpg
+wwwroot\images\blog\t2.jpg
+wwwroot\images\blog\t3.jpg
+wwwroot\images\client_logo\1.png
+wwwroot\images\client_logo\2.png
+wwwroot\images\client_logo\3.png
+wwwroot\images\client_logo\4.png
+wwwroot\images\client_logo\5.png
+wwwroot\images\close.png
+wwwroot\images\favicon.png
+wwwroot\images\gallery\1.jpg
+wwwroot\images\gallery\10.jpg
+wwwroot\images\gallery\11.jpg
+wwwroot\images\gallery\12.jpg
+wwwroot\images\gallery\13.jpg
+wwwroot\images\gallery\14.jpg
+wwwroot\images\gallery\15.jpg
+wwwroot\images\gallery\16.jpg
+wwwroot\images\gallery\17.jpg
+wwwroot\images\gallery\18.jpg
+wwwroot\images\gallery\19.jpg
+wwwroot\images\gallery\2.jpg
+wwwroot\images\gallery\20.jpg
+wwwroot\images\gallery\3.jpg
+wwwroot\images\gallery\4.jpg
+wwwroot\images\gallery\5.jpg
+wwwroot\images\gallery\6.jpg
+wwwroot\images\gallery\7.jpg
+wwwroot\images\gallery\8.jpg
+wwwroot\images\gallery\9.jpg
+wwwroot\images\home_01\1.jpg
+wwwroot\images\home_01\after.png
+wwwroot\images\home_01\layer.png
+wwwroot\images\home_01\p1.jpg
+wwwroot\images\home_01\p2.jpg
+wwwroot\images\home_01\p3.jpg
+wwwroot\images\home_01\p4.jpg
+wwwroot\images\home_01\p5.jpg
+wwwroot\images\home_01\p6.jpg
+wwwroot\images\home_01\p7.jpg
+wwwroot\images\home_01\p8.jpg
+wwwroot\images\home_01\quote.png
+wwwroot\images\home_01\t1.png
+wwwroot\images\home_01\t2.png
+wwwroot\images\home_01\t3.png
+wwwroot\images\home_02\1.jpg
+wwwroot\images\home_02\s1.jpg
+wwwroot\images\home_02\s2.jpg
+wwwroot\images\home_02\s3.jpg
+wwwroot\images\home_02\s4.jpg
+wwwroot\images\home_02\s5.jpg
+wwwroot\images\home_02\t1.jpg
+wwwroot\images\home_02\t2.jpg
+wwwroot\images\home_02\t3.jpg
+wwwroot\images\home_02\t4.jpg
+wwwroot\images\home_02\t5.jpg
+wwwroot\images\home_02\t6.jpg
+wwwroot\images\home_02\t7.jpg
+wwwroot\images\home_02\t8.jpg
+wwwroot\images\home_03\1.jpg
+wwwroot\images\home_03\2.jpg
+wwwroot\images\home_03\3.jpg
+wwwroot\images\home_03\4.jpg
+wwwroot\images\home_03\t1.jpg
+wwwroot\images\home_03\t2.jpg
+wwwroot\images\home_03\t3.jpg
+wwwroot\images\icons\1.png
+wwwroot\images\icons\2.png
+wwwroot\images\icons\3.png
+wwwroot\images\icons\4.png
+wwwroot\images\instagram\1.jpg
+wwwroot\images\instagram\10.jpg
+wwwroot\images\instagram\11.jpg
+wwwroot\images\instagram\2.jpg
+wwwroot\images\instagram\3.jpg
+wwwroot\images\instagram\4.jpg
+wwwroot\images\instagram\5.jpg
+wwwroot\images\instagram\6.jpg
+wwwroot\images\instagram\7.jpg
+wwwroot\images\instagram\8.jpg
+wwwroot\images\instagram\9.jpg
+wwwroot\images\logo.png
+wwwroot\images\logo2.png
+wwwroot\images\product\1.jpg
+wwwroot\images\product\2.jpg
+wwwroot\images\product\3.jpg
+wwwroot\images\product\4.jpg
+wwwroot\images\product\5.jpg
+wwwroot\images\product\6.jpg
+wwwroot\images\product\7.jpg
+wwwroot\images\product\8.jpg
+wwwroot\images\product\9.jpg
+wwwroot\images\product\p1.jpg
+wwwroot\images\product\p2.jpg
+wwwroot\images\product\p3.jpg
+wwwroot\images\product\s1.jpg
+wwwroot\images\product\s2.jpg
+wwwroot\images\product\s3.jpg
+wwwroot\images\product\s4.jpg
+wwwroot\images\single_service\1.jpg
+wwwroot\images\single_service\2.jpg
+wwwroot\images\single_service\3.jpg
+wwwroot\images\single_team\1.jpg
+wwwroot\js\bootstrap.min.js
+wwwroot\js\extensions\revolution.extension.actions.min.js
+wwwroot\js\extensions\revolution.extension.carousel.min.js
+wwwroot\js\extensions\revolution.extension.kenburn.min.js
+wwwroot\js\extensions\revolution.extension.layeranimation.min.js
+wwwroot\js\extensions\revolution.extension.migration.min.js
+wwwroot\js\extensions\revolution.extension.navigation.min.js
+wwwroot\js\extensions\revolution.extension.parallax.min.js
+wwwroot\js\extensions\revolution.extension.slideanims.min.js
+wwwroot\js\extensions\revolution.extension.video.min.js
+wwwroot\js\gmaps.js
+wwwroot\js\jquery-ui.js
+wwwroot\js\jquery.appear.js
+wwwroot\js\jquery.datetimepicker.full.min.js
+wwwroot\js\jquery.js
+wwwroot\js\jquery.nice-select.min.js
+wwwroot\js\jquery.themepunch.revolution.min.js
+wwwroot\js\jquery.themepunch.tools.min.js
+wwwroot\js\lightcase.js
+wwwroot\js\lightslider.js
+wwwroot\js\owl.carousel.min.js
+wwwroot\js\ResizeSensor.min.js
+wwwroot\js\slick.js
+wwwroot\js\theia-sticky-sidebar.min.js
+wwwroot\js\theme.js
+wwwroot\js\tweenmax.min.js
+wwwroot\lib\Management\css\demo.css
+wwwroot\lib\Management\fonts\boxicons.scss
+wwwroot\lib\Management\img\avatars\1.png
+wwwroot\lib\Management\img\avatars\5.png
+wwwroot\lib\Management\img\avatars\6.png
+wwwroot\lib\Management\img\avatars\7.png
+wwwroot\lib\Management\img\backgrounds\18.jpg
+wwwroot\lib\Management\img\elements\1.jpg
+wwwroot\lib\Management\img\elements\11.jpg
+wwwroot\lib\Management\img\elements\12.jpg
+wwwroot\lib\Management\img\elements\13.jpg
+wwwroot\lib\Management\img\elements\17.jpg
+wwwroot\lib\Management\img\elements\18.jpg
+wwwroot\lib\Management\img\elements\19.jpg
+wwwroot\lib\Management\img\elements\2.jpg
+wwwroot\lib\Management\img\elements\20.jpg
+wwwroot\lib\Management\img\elements\3.jpg
+wwwroot\lib\Management\img\elements\4.jpg
+wwwroot\lib\Management\img\elements\5.jpg
+wwwroot\lib\Management\img\elements\7.jpg
+wwwroot\lib\Management\img\favicon\favicon.ico
+wwwroot\lib\Management\img\icons\brands\asana.png
+wwwroot\lib\Management\img\icons\brands\behance.png
+wwwroot\lib\Management\img\icons\brands\dribbble.png
+wwwroot\lib\Management\img\icons\brands\facebook.png
+wwwroot\lib\Management\img\icons\brands\github.png
+wwwroot\lib\Management\img\icons\brands\google.png
+wwwroot\lib\Management\img\icons\brands\instagram.png
+wwwroot\lib\Management\img\icons\brands\mailchimp.png
+wwwroot\lib\Management\img\icons\brands\slack.png
+wwwroot\lib\Management\img\icons\brands\twitter.png
+wwwroot\lib\Management\img\icons\unicons\cc-primary.png
+wwwroot\lib\Management\img\icons\unicons\cc-success.png
+wwwroot\lib\Management\img\icons\unicons\cc-warning.png
+wwwroot\lib\Management\img\icons\unicons\chart-success.png
+wwwroot\lib\Management\img\icons\unicons\chart.png
+wwwroot\lib\Management\img\icons\unicons\paypal.png
+wwwroot\lib\Management\img\icons\unicons\wallet-info.png
+wwwroot\lib\Management\img\icons\unicons\wallet.png
+wwwroot\lib\Management\img\illustrations\girl-doing-yoga-light.png
+wwwroot\lib\Management\img\illustrations\man-with-laptop-light.png
+wwwroot\lib\Management\img\illustrations\page-misc-error-light.png
+wwwroot\lib\Management\img\layouts\layout-container-light.png
+wwwroot\lib\Management\img\layouts\layout-fluid-light.png
+wwwroot\lib\Management\img\layouts\layout-without-menu-light.png
+wwwroot\lib\Management\img\layouts\layout-without-navbar-light.png
+wwwroot\lib\Management\js\bootstrap.js
+wwwroot\lib\Management\js\config.js
+wwwroot\lib\Management\js\dashboards-analytics.js
+wwwroot\lib\Management\js\extended-ui-perfect-scrollbar.js
+wwwroot\lib\Management\js\form-basic-inputs.js
+wwwroot\lib\Management\js\helpers.js
+wwwroot\lib\Management\js\main.js
+wwwroot\lib\Management\js\menu.js
+wwwroot\lib\Management\js\pages-account-settings-account.js
+wwwroot\lib\Management\js\ui-modals.js
+wwwroot\lib\Management\js\ui-popover.js
+wwwroot\lib\Management\js\ui-toasts.js
+wwwroot\lib\Management\libs\apex-charts\apex-charts.scss
+wwwroot\lib\Management\libs\apex-charts\apexcharts.js
+wwwroot\lib\Management\libs\highlight\highlight-github.scss
+wwwroot\lib\Management\libs\highlight\highlight.js
+wwwroot\lib\Management\libs\highlight\highlight.scss
+wwwroot\lib\Management\libs\jquery\jquery.js
+wwwroot\lib\Management\libs\masonry\masonry.js
+wwwroot\lib\Management\libs\perfect-scrollbar\perfect-scrollbar.js
+wwwroot\lib\Management\libs\perfect-scrollbar\perfect-scrollbar.scss
+wwwroot\lib\Management\libs\popper\popper.js
+wwwroot\lib\Management\scss\core.scss
+wwwroot\lib\Management\scss\pages\page-account-settings.scss
+wwwroot\lib\Management\scss\pages\page-auth.scss
+wwwroot\lib\Management\scss\pages\page-icons.scss
+wwwroot\lib\Management\scss\pages\page-misc.scss
+wwwroot\lib\Management\scss\theme-default.scss
+wwwroot\lib\Management\scss\_bootstrap-extended.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\forms\_floating-labels.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\forms\_form-control.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\forms\_form-range.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\forms\_form-select.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\forms\_input-group.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\forms\_labels.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\forms\_validation.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\mixins\_alert.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\mixins\_badge.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\mixins\_buttons.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\mixins\_caret.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\mixins\_dropdown.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\mixins\_forms.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\mixins\_list-group.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\mixins\_misc.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\mixins\_navs.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\mixins\_pagination.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\mixins\_progress.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\mixins\_table-variants.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\mixins\_toasts.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_accordion.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_alert.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_badge.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_breadcrumb.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_button-group.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_buttons.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_card.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_carousel.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_close.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_dropdown.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_forms.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_functions.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_include.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_list-group.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_mixins.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_modal.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_nav.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_navbar.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_offcanvas.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_pagination.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_popover.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_progress.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_reboot.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_root.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_spinners.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_tables.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_toasts.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_tooltip.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_type.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_utilities-ltr.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_utilities.scss
+wwwroot\lib\Management\scss\_bootstrap-extended\_variables.scss
+wwwroot\lib\Management\scss\_bootstrap.scss
+wwwroot\lib\Management\scss\_colors.scss
+wwwroot\lib\Management\scss\_components.scss
+wwwroot\lib\Management\scss\_components\mixins\_app-brand.scss
+wwwroot\lib\Management\scss\_components\mixins\_avatar.scss
+wwwroot\lib\Management\scss\_components\mixins\_footer.scss
+wwwroot\lib\Management\scss\_components\mixins\_menu.scss
+wwwroot\lib\Management\scss\_components\mixins\_misc.scss
+wwwroot\lib\Management\scss\_components\mixins\_navbar.scss
+wwwroot\lib\Management\scss\_components\mixins\_text-divider.scss
+wwwroot\lib\Management\scss\_components\_app-brand.scss
+wwwroot\lib\Management\scss\_components\_avatar.scss
+wwwroot\lib\Management\scss\_components\_base.scss
+wwwroot\lib\Management\scss\_components\_common.scss
+wwwroot\lib\Management\scss\_components\_footer.scss
+wwwroot\lib\Management\scss\_components\_include.scss
+wwwroot\lib\Management\scss\_components\_layout.scss
+wwwroot\lib\Management\scss\_components\_menu.scss
+wwwroot\lib\Management\scss\_components\_mixins.scss
+wwwroot\lib\Management\scss\_components\_text-divider.scss
+wwwroot\lib\Management\scss\_components\_variables.scss
+wwwroot\lib\Management\scss\_custom-variables\_bootstrap-extended.scss
+wwwroot\lib\Management\scss\_custom-variables\_components.scss
+wwwroot\lib\Management\scss\_custom-variables\_libs.scss
+wwwroot\lib\Management\scss\_custom-variables\_pages.scss
+wwwroot\lib\Management\scss\_custom-variables\_support.scss
+wwwroot\lib\Management\scss\_theme\_common.scss
+wwwroot\lib\Management\scss\_theme\_theme.scss
+wwwroot\lib\Management\tasks\build.js
+wwwroot\lib\Management\tasks\prod.js
+wwwroot\lib\Management\vendor\css\core.css
+wwwroot\lib\Management\vendor\css\pages\page-account-settings.css
+wwwroot\lib\Management\vendor\css\pages\page-auth.css
+wwwroot\lib\Management\vendor\css\pages\page-icons.css
+wwwroot\lib\Management\vendor\css\pages\page-misc.css
+wwwroot\lib\Management\vendor\css\theme-default.css
+wwwroot\lib\Management\vendor\fonts\boxicons.css
+wwwroot\lib\Management\vendor\fonts\boxicons\boxicons.eot
+wwwroot\lib\Management\vendor\fonts\boxicons\boxicons.svg
+wwwroot\lib\Management\vendor\fonts\boxicons\boxicons.ttf
+wwwroot\lib\Management\vendor\fonts\boxicons\boxicons.woff
+wwwroot\lib\Management\vendor\fonts\boxicons\boxicons.woff2
+wwwroot\lib\Management\vendor\js\bootstrap.js
+wwwroot\lib\Management\vendor\js\helpers.js
+wwwroot\lib\Management\vendor\js\menu.js
+wwwroot\lib\Management\vendor\libs\apex-charts\apex-charts.css
+wwwroot\lib\Management\vendor\libs\apex-charts\apexcharts.js
+wwwroot\lib\Management\vendor\libs\highlight\highlight-github.css
+wwwroot\lib\Management\vendor\libs\highlight\highlight.css
+wwwroot\lib\Management\vendor\libs\highlight\highlight.js
+wwwroot\lib\Management\vendor\libs\jquery\jquery.js
+wwwroot\lib\Management\vendor\libs\masonry\masonry.js
+wwwroot\lib\Management\vendor\libs\perfect-scrollbar\perfect-scrollbar.css
+wwwroot\lib\Management\vendor\libs\perfect-scrollbar\perfect-scrollbar.js
+wwwroot\lib\Management\vendor\libs\popper\popper.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\css\animate.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\css\bootstrap.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\css\icofont.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\css\ignore_for_wp.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\css\jquery.datetimepicker.min.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\css\lightcase.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\css\lightslider.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\css\makeover-icon.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\css\nice-select.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\css\nounicon.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\css\owl.carousel.min.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\css\owl.theme.default.min.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\css\preset.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\css\responsive.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\css\settings.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\css\slick.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\css\theme.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\fonts\lightcase.svg
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\fonts\MakeOver.svg
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\fonts\noun.svg
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\fonts\revicons\revicons.svg
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\bootstrap.min.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\extensions\revolution.extension.actions.min.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\extensions\revolution.extension.carousel.min.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\extensions\revolution.extension.kenburn.min.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\extensions\revolution.extension.layeranimation.min.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\extensions\revolution.extension.migration.min.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\extensions\revolution.extension.navigation.min.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\extensions\revolution.extension.parallax.min.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\extensions\revolution.extension.slideanims.min.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\extensions\revolution.extension.video.min.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\gmaps.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\jquery-ui.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\jquery.appear.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\jquery.datetimepicker.full.min.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\jquery.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\jquery.nice-select.min.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\jquery.themepunch.revolution.min.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\jquery.themepunch.tools.min.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\lightcase.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\lightslider.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\owl.carousel.min.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\ResizeSensor.min.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\slick.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\theia-sticky-sidebar.min.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\theme.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\js\tweenmax.min.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\css\demo.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\img\favicon\favicon.ico
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\js\config.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\js\dashboards-analytics.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\js\extended-ui-perfect-scrollbar.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\js\form-basic-inputs.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\js\main.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\js\pages-account-settings-account.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\js\ui-modals.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\js\ui-popover.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\js\ui-toasts.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\css\core.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\css\pages\page-account-settings.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\css\pages\page-auth.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\css\pages\page-icons.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\css\pages\page-misc.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\css\theme-default.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\fonts\boxicons.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\fonts\boxicons\boxicons.svg
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\js\bootstrap.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\js\helpers.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\js\menu.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\libs\apex-charts\apex-charts.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\libs\apex-charts\apexcharts.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\libs\highlight\highlight-github.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\libs\highlight\highlight.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\libs\highlight\highlight.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\libs\jquery\jquery.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\libs\masonry\masonry.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\libs\perfect-scrollbar\perfect-scrollbar.css
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\libs\perfect-scrollbar\perfect-scrollbar.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\vendor\libs\popper\popper.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\js\bootstrap.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\js\helpers.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\js\menu.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\libs\apex-charts\apexcharts.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\libs\highlight\highlight.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\libs\jquery\jquery.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\libs\masonry\masonry.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\libs\perfect-scrollbar\perfect-scrollbar.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\libs\popper\popper.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\tasks\build.js
+C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\wwwroot\lib\Management\tasks\prod.js

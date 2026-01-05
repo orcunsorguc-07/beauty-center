@@ -1,0 +1,280 @@
+﻿@model OS.BeautyCenterWebUI.Models.Entities.MainPage
+@{
+    ViewData["Title"] = "Edit";
+    Layout = "~/Areas/Management/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="row">
+    <div class="col-lg-12 mb-4 order-0">
+        <div class="card">
+            <div class="card-body">
+
+                <div class="row">
+                    <div class="col-12">
+                        <form enctype="multipart/form-data" method="post" asp-action="Edit" asp-controller="MainPage">
+                            @Html.AntiForgeryToken()
+
+                            @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+
+
+                            @Html.HiddenFor(model => model.Id)
+
+                            @Html.HiddenFor(model => model.CreatedBy)
+                            @Html.HiddenFor(model => model.CreatedAt)
+                            @Html.HiddenFor(model => model.UpdatedBy)
+                            @Html.HiddenFor(model => model.UpdatedAt)
+                            @Html.HiddenFor(model => model.IsActive)
+                            @Html.HiddenFor(model => model.IsDeleted)
+
+                            @Html.HiddenFor(model => model.BannerImage)
+                            @Html.HiddenFor(model => model.AboutImage)
+                            @Html.HiddenFor(model => model.AppointmentImage)
+                            @Html.HiddenFor(model => model.TestimonialImages)
+
+
+                            <div class="form-group">
+                                <label asp-for="BannerLogo" class="form-label"></label>
+                                <input type="text" class="form-control" asp-for="BannerLogo" />
+                                <span asp-validation-for="BannerLogo" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="BannerTitle" class="form-label"></label>
+                                <input type="text" class="form-control" asp-for="BannerTitle" />
+                                <span asp-validation-for="BannerTitle" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="BannerDescription" class="form-label"></label>
+                                <textarea type="text" class="form-control" rows="3" cols="10" asp-for="BannerDescription"></textarea>
+                                <span asp-validation-for="BannerDescription" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="BannerButton" class="form-label"></label>
+                                <input type="text" class="form-control" asp-for="BannerButton" />
+                                <span asp-validation-for="BannerButton" class="form-text text-danger"></span>
+                            </div>
+
+                            <img src="~/@(Model.BannerImage)" width="75" />
+
+                            <div class="form-group">
+                                <label asp-for="BannerImage" class="form-label"></label>
+                                <input type="file" class="form-control" name="BannerImage" />
+                            </div>
+
+                            <hr />
+
+                            <img src="~/@(Model.AboutImage)" width="75" />
+
+                            <div class="form-group">
+                                <label asp-for="AboutImage" class="form-label"></label>
+                                <input type="file" class="form-control" name="AboutImage" />
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="AboutUpperTitle" class="form-label"></label>
+                                <input type="text" class="form-control" asp-for="AboutUpperTitle" />
+                                <span asp-validation-for="AboutUpperTitle" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="AboutTitle" class="form-label"></label>
+                                <input type="text" class="form-control" asp-for="AboutTitle" />
+                                <span asp-validation-for="AboutTitle" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="AboutUpperDescreption" class="form-label"></label>
+                                <textarea type="text" class="form-control" rows="3" cols="10" asp-for="AboutUpperDescreption"></textarea>
+                                <span asp-validation-for="AboutUpperDescreption" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="AboutDescreption" class="form-label"></label>
+                                <textarea type="text" class="form-control" rows="3" cols="10" asp-for="AboutDescreption"></textarea>
+                                <span asp-validation-for="AboutDescreption" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="AboutButton" class="form-label"></label>
+                                <input type="text" class="form-control" asp-for="AboutButton" />
+                                <span asp-validation-for="AboutButton" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="AboutNumber" class="form-label"></label>
+                                <input type="number" class="form-control" asp-for="AboutNumber" />
+                                <span asp-validation-for="AboutNumber" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="AboutDescreption2" class="form-label"></label>
+                                <textarea type="text" class="form-control" rows="3" cols="10" asp-for="AboutDescreption2"></textarea>
+                                <span asp-validation-for="AboutDescreption2" class="form-text text-danger"></span>
+                            </div>
+
+                            <hr />
+
+                            <div class="form-group">
+                                <label asp-for="ServiceUpperTitle" class="form-label"></label>
+                                <input type="text" class="form-control" asp-for="ServiceUpperTitle" />
+                                <span asp-validation-for="ServiceUpperTitle" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="ServiceTitle" class="form-label"></label>
+                                <input type="text" class="form-control" asp-for="ServiceTitle" />
+                                <span asp-validation-for="ServiceTitle" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="ServiceDescription" class="form-label"></label>
+                                <textarea type="text" class="form-control" rows="3" cols="10" asp-for="ServiceDescription"></textarea>
+                                <span asp-validation-for="ServiceDescription" class="form-text text-danger"></span>
+                            </div>
+
+                            <hr />
+
+                            <div class="form-group">
+                                <label asp-for="AppointmentTitle" class="form-label"></label>
+                                <input type="text" class="form-control" asp-for="AppointmentTitle" />
+                                <span asp-validation-for="AppointmentTitle" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="AppointmentDescreption" class="form-label"></label>
+                                <textarea type="text" class="form-control" rows="3" cols="10" asp-for="AppointmentDescreption"></textarea>
+                                <span asp-validation-for="AppointmentDescreption" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="AppointmentLogo" class="form-label"></label>
+                                <input type="text" class="form-control" asp-for="AppointmentLogo" />
+                                <span asp-validation-for="AppointmentLogo" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="AppointmentTitle2" class="form-label"></label>
+                                <input type="text" class="form-control" asp-for="AppointmentTitle2" />
+                                <span asp-validation-for="AppointmentTitle2" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="AppointmentDescreption2" class="form-label"></label>
+                                <textarea type="text" class="form-control" rows="3" cols="10" asp-for="AppointmentDescreption2"></textarea>
+                                <span asp-validation-for="AppointmentDescreption2" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="AppointmentLogo2" class="form-label"></label>
+                                <input type="text" class="form-control" asp-for="AppointmentLogo2" />
+                                <span asp-validation-for="AppointmentLogo2" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="AppointmentTitle3" class="form-label"></label>
+                                <input type="text" class="form-control" asp-for="AppointmentTitle3" />
+                                <span asp-validation-for="AppointmentTitle3" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="AppointmentDescreption3" class="form-label"></label>
+                                <textarea type="text" class="form-control" rows="3" cols="10" asp-for="AppointmentDescreption3"></textarea>
+                                <span asp-validation-for="AppointmentDescreption3" class="form-text text-danger"></span>
+                            </div>
+
+                            <img src="~/@(Model.AppointmentImage)" width="75" />
+
+                            <div class="form-group">
+                                <label asp-for="AppointmentImage" class="form-label"></label>
+                                <input type="file" class="form-control" name="AppointmentImage" />
+                            </div>
+
+                            <hr />
+
+                            <div class="form-group">
+                                <label asp-for="TestimonialNumbers" class="form-label"></label>
+                                <input type="number" class="form-control" asp-for="TestimonialNumbers" />
+                                <span asp-validation-for="TestimonialNumbers" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="TestimonialDescreptions" class="form-label"></label>
+                                <textarea type="text" class="form-control" rows="3" cols="10" asp-for="TestimonialDescreptions"></textarea>
+                                <span asp-validation-for="TestimonialDescreptions" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="TestimonialNames" class="form-label"></label>
+                                <input type="text" class="form-control" asp-for="TestimonialNames" />
+                                <span asp-validation-for="TestimonialNames" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="TestimonialLocations" class="form-label"></label>
+                                <textarea type="text" class="form-control" rows="3" cols="10" asp-for="TestimonialLocations"></textarea>
+                                <span asp-validation-for="TestimonialLocations" class="form-text text-danger"></span>
+                            </div>
+
+                            <img src="~/@(Model.TestimonialImages)" width="75" />
+
+                            <div class="form-group">
+                                <label asp-for="TestimonialImages" class="form-label"></label>
+                                <input type="file" class="form-control" name="TestimonialImages" />
+                            </div>
+
+                            <hr />
+
+                            <div class="form-group">
+                                <label asp-for="BlogUpperTitle" class="form-label"></label>
+                                <input type="text" class="form-control" asp-for="BlogUpperTitle" />
+                                <span asp-validation-for="BlogUpperTitle" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="BlogTitle" class="form-label"></label>
+                                <input type="text" class="form-control" asp-for="BlogTitle" />
+                                <span asp-validation-for="BlogTitle" class="form-text text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="BlogDescreption" class="form-label"></label>
+                                <textarea type="text" class="form-control" rows="3" cols="10" asp-for="BlogDescreption"></textarea>
+                                <span asp-validation-for="BlogDescreption" class="form-text text-danger"></span>
+                            </div>
+
+
+                            <div class="form-group mt-3">
+                                <a asp-controller="MainPage" asp-action="Index" class="btn btn-secondary float-left">Geri</a>
+                                <button type="submit" class="btn btn-primary float-end d-none" id="btn-submit">Kaydet</button>
+
+                                <button type="button" class="btn btn-primary float-end" id="btn-confirm">Kaydet</button>
+                            </div>
+
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+
+            $(document).on('click', '#btn-confirm', async function () {
+                var elem = this;
+                var action = await ConfirmModal("Güncellemek istediğinizden emin misiniz?");
+                if (action) {
+                    document.getElementById("btn-submit").click();
+                }
+                else {
+                    ShowInfo("İptal Edildi!");
+                }
+            });
+        });
+    </script>
+}

@@ -1,0 +1,173 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = OS.BeautyCenterWebUI
+build_property.RootNamespace = OS.BeautyCenterWebUI
+build_property.ProjectDir = C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\orcun\OneDrive\Masaüstü\Güzellik Merkezi Uygulaması (Proje)\OS.BeautyCenter\OS.BeautyCenterWebUI
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/Appointment/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xBcHBvaW50bWVudFxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/Appointment/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xBcHBvaW50bWVudFxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/Appointment/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xBcHBvaW50bWVudFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/Blog/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xCbG9nXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/Blog/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xCbG9nXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/Blog/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xCbG9nXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/Dashboard/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xEYXNoYm9hcmRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/MainPage/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xNYWluUGFnZVxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/MainPage/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xNYWluUGFnZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/Service/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xTZXJ2aWNlXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/Service/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xTZXJ2aWNlXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/Service/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xTZXJ2aWNlXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/Shared/_AdminFooter.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xTaGFyZWRcX0FkbWluRm9vdGVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/Shared/_AdminHead.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xTaGFyZWRcX0FkbWluSGVhZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/Shared/_AdminLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xTaGFyZWRcX0FkbWluTGF5b3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/Shared/_AdminNav.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xTaGFyZWRcX0FkbWluTmF2LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/Shared/_AdminScripts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xTaGFyZWRcX0FkbWluU2NyaXB0cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/Shared/_AdminSidebar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xTaGFyZWRcX0FkbWluU2lkZWJhci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/User/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xVc2VyXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/User/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xVc2VyXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Areas/Management/Views/User/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcTWFuYWdlbWVudFxWaWV3c1xVc2VyXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Views/Home/About.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBYm91dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Views/Home/Appointment.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBcHBvaW50bWVudC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Views/Home/Blog.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxCbG9nLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Views/Home/Contact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDb250YWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Views/Home/Service.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxTZXJ2aWNlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Views/Shared/_Footer.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Gb290ZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Views/Shared/_Head.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9IZWFkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Views/Shared/_Header.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9IZWFkZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Views/Shared/_Scripts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9TY3JpcHRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/Views/Shared/_Sidebar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9TaWRlYmFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = X1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/orcun/OneDrive/Masaüstü/Güzellik Merkezi Uygulaması (Proje)/OS.BeautyCenter/OS.BeautyCenterWebUI/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = X1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
